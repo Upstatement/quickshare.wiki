@@ -49,6 +49,16 @@ The message you want to tweet. If not defined, it defaults to the value of the `
 
 The Twitter username intended as the account who linked the content. Will append "via @*username*" to the end of the tweet. Twitter handles resolving the username after the user posts the tweet. This parameter is optional, default is for it not to be included in the message.
 
+##### Count ID
+
+* `data-qs-count-id="id"`
+
+Specifying this attribute will trigger an Ajax GET request to get the number of times the URL has been tweeted. Note that this is a naive approach - support might end unexepectedly and it will only look for exactly the same URL (not different versions - `http://www.test.com`, `http://test.com`, and `http://www.test.com` are all different). The `id` value is the CSS ID of the attribute who's text value to manipulate, as in
+
+```javascript
+$(id).text(count);
+```
+
 ---
 ###Facebook (sharing)
 ---
@@ -58,7 +68,13 @@ To share content on Facebook, QuickShare links to the Facebook share endpoint, w
 
 ####Attributes
 
-*no additional attributes*
+* `data-qs-count-id="id"`
+
+Specifying this attribute will trigger an Ajax GET request to get the number of times the URL has been shared on Facebook (does not include likes/comments/etc). This approach uses a public Facebook API, but support might unexpectedly end. The `id` value is the CSS ID of the attribute who's text value to manipulate, as in
+
+```javascript
+$(id).text(count);
+```
 
 ---
 ###Google Plus (sharing)
