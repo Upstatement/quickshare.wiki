@@ -20,7 +20,7 @@ Great question! Check out our [Service Attributes Reference](https://github.com/
 
 **QuickShare is too big! Can you make it smaller?**
 
-Part of the way QuickShare was written was to accomodate different use cases. So if you want to 'trim the fat' and reduce it to the minimum you need (including what dependencies are required), checkout the [Slimming Down](https://github.com/Upstatement/quickshare/wiki/Slimming-Down) guide.
+Part of the way QuickShare was written was to accomodate different use cases. So if you want to 'trim the fat' and reduce it to the minimum you need (including what dependencies are required), check out the [Slimming Down](https://github.com/Upstatement/quickshare/wiki/Slimming-Down) guide.
 
 **What testing have you done?**
 
