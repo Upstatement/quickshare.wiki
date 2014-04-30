@@ -53,7 +53,7 @@ The Twitter username intended as the account who linked the content. Will append
 
 * `data-qs-count-selector="selector"`
 
-Specifying this attribute will trigger an Ajax GET request to get the number of times the URL has been tweeted. Note that this is a naive approach - support might end unexepectedly and it will only look for exactly the same URL (not different versions - `http://www.test.com`, `http://test.com`, and `http://www.test.com` are all different). The `selector` value is the CSS selector of the HTML element who's text value to manipulate.
+Specifying this attribute will trigger an Ajax GET request to get the number of times the URL has been tweeted. Note that this is a naive approach - support might end unexpectedly and it will only look for exactly the same URL (not different versions - `http://www.test.com`, `http://test.com`, and `http://www.test.com` are all different). The `selector` value is the CSS selector of the HTML element who's text value to manipulate.
 
 ---
 ###Facebook (sharing)
@@ -66,7 +66,7 @@ To share content on Facebook, QuickShare links to the Facebook share endpoint, w
 
 ##### Count Selector
 
-* `data-qs-count-selector="id"`
+* `data-qs-count-selector="selector"`
 
 Specifying this attribute will trigger an Ajax GET request to get the number of times the URL has been shared on Facebook (does not include likes/comments/etc). This approach uses a public Facebook API, but support might unexpectedly end. The `selector` value is the CSS selector of the HTML element who's text value to manipulate.
 
