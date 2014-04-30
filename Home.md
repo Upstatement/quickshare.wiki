@@ -30,4 +30,4 @@ The QuickShare repository comes with some existing test automation. This is main
 
 Check out our '[What needs to be done?](https://github.com/Upstatement/quickshare/wiki/What-needs-to-be-done%3F)' page. 
 
-tl;dr - More services! More customisation! more testing!
+tl;dr - More services! More customisation! More testing!
