@@ -16,7 +16,11 @@ Currently, the services supported are:
 
 **What customization options are available for the content I want to share on Twitter, Facebook, Google Plus etc?**
 
-Great question! Check out our [Service Attributes Reference](https://github.com/Upstatement/quickshare/wiki/Service-Attributes-Reference) to see what options are available?
+Great question! Check out our [Service Attributes Reference](https://github.com/Upstatement/quickshare/wiki/Service-Attributes-Reference) to see what options are available.
+
+**QuickShare is too big! Can you make it smaller?**
+
+Part of the way QuickShare was written was to accomodate different use cases. So if you want to 'trim the fat' and reduce it to the minimum you need (including what dependencies are required), checkout the [Slimming Down](https://github.com/Upstatement/quickshare/wiki/Slimming-Down) guide.
 
 **What testing have you done?**
 
@@ -24,4 +28,6 @@ The QuickShare repository comes with some existing test automation. This is main
 
 **How can I contribute?**
 
-Check out our ['What needs to be done?'](https://github.com/Upstatement/quickshare/wiki/What-needs-to-be-done%3F) page. tl;dr more services! more customisation! more testing!
+Check out our '[What needs to be done?](https://github.com/Upstatement/quickshare/wiki/What-needs-to-be-done%3F)' page. 
+
+tl;dr - More services! More customisation! more testing!
