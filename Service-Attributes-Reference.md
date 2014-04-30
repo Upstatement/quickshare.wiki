@@ -1,3 +1,5 @@
+Any customisation of the content that gets shared takes the form of data attributes on the anchor tag. The values of the attributes do not have to be percent-escaped.
+
 ---
 ###Common
 ---
