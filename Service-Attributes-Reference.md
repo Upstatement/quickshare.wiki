@@ -18,6 +18,12 @@ The url to share. The default is the value of `window.location.href`, the curren
 
 The title of the content to share. This field is not always used by every service but it is recommended that it is defined. The default is `Sharing: `.
 
+#####Suffix
+
+* `data-qs-suffix="suffix"`
+
+A string to append to the end of the URL. *Note*: that the URL will remove all trailing forward slashes from the URL before adding the suffix, and to add one to the beginning of the suffix if intended. If not specified, the URL will remain unchanged from the value of the `data-qs-url` attribute.
+
 ##### Target
 
 * `target="value"`
