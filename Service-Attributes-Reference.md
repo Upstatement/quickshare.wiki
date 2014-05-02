@@ -118,3 +118,33 @@ The subject header of the email. This defaults to the value of the `data-qs-titl
 The email address of the account to which to send the email. To add multiple addresses, simply have each address comma separated, such as in the example below.
 
 `data-qs-send-to="one@example.com,two@example.com"`
+
+---
+###Reddit
+---
+`data-qs-service="reddit"`
+
+Sharing on reddit will link to the submit portal for reddit, with the value of the `data-qs-url` attribute as the content link to be shared, and the value of the `data-qs-title` attribute as the title of the post.
+
+####Attributes
+
+##### Count Selector
+
+* `data-qs-count-selector="selector"`
+
+Specifying this attribute will trigger an Ajax GET request to get the number of upvotes the URL received on reddit. The `selector` value is the CSS selector of the HTML element who's text value to manipulate.
+
+---
+###Hacker News
+---
+`data-qs-service="hacker-news"`
+
+Sharing on Hacker News will link to the submit portal for Hacker News, with the value of the `data-qs-url` attribute as the content link to be shared, and the value of the `data-qs-title` attribute as the title of the post.
+
+####Attributes
+
+##### Count Selector
+
+* `data-qs-count-selector="selector"`
+
+Specifying this attribute will trigger an Ajax GET request to get the number of points the URL received on Hacker News. The `selector` value is the CSS selector of the HTML element who's text value to manipulate.
