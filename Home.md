@@ -13,6 +13,8 @@ Currently, the services supported are:
 * Facebook (Sharing)
 * Google Plus (Sharing)
 * Email (native client/mailto)
+* Hacker News
+* Reddit
 
 **What customization options are available for the content I want to share on Twitter, Facebook, Google Plus etc?**
 
