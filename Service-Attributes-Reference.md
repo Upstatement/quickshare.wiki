@@ -148,3 +148,26 @@ Sharing on Hacker News will link to the submit portal for Hacker News, with the 
 * `data-qs-count-selector="selector"`
 
 Specifying this attribute will trigger an Ajax GET request to get the number of points the URL received on Hacker News. The `selector` value is the CSS selector of the HTML element who's text value to manipulate.
+
+---
+###LinkedIn
+---
+
+`data-qs-service="linkedin"`
+
+To share content on LinkedIn, LinkedIn exposes an endpoint to compose a share dialog using the user's current logged-in account, with a fully customisible message. *LinkedIn uses the `title` attribute as the title of the message*.
+
+####Attributes
+
+##### Summary
+
+* `data-qs-summary="summary"`
+
+The message body of the share dialog that will be published alongside the url.
+
+##### Source
+
+* `data-qs-source="source"`
+
+The source where the content was originated from.
+
