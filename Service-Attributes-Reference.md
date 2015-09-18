@@ -1,8 +1,8 @@
 Any customization of the content that gets shared takes the form of data attributes on the anchor tag. The values of the attributes do not have to be percent-escaped.
 
----
+
 ##Common
----
+
 
 *The following attributes are available for all social media*
 
@@ -33,9 +33,9 @@ This is a link tag attribute as [defined by W3C](http://www.w3schools.com/tags/a
 * `_blank` - open link in new window or tab
 * `_self` - open link in same window (default)
 
----
+
 ##Twitter
----
+
 
 `data-qs-service="twitter"`
 
@@ -61,9 +61,9 @@ The Twitter username intended as the account who linked the content. Will append
 
 Specifying this attribute will trigger an Ajax GET request to get the number of times the URL has been tweeted. Note that this is a naive approach - support might end unexpectedly and it will only look for exactly the same URL (not different versions - `http://www.test.com`, `http://test.com`, and `http://www.test.com` are all different). The `selector` value is the CSS selector of the HTML element who's text value to manipulate.
 
----
+
 ##Facebook (sharing)
----
+
 `data-qs-service="facebook-share"`
 
 To share content on Facebook, QuickShare links to the Facebook share endpoint, which opens up a new post dialogue to share a link through the currently logged-in user's account. Facebook will automatically fill out the information (including thumbnail and blurb) using information gathered through its Open Graph web crawler, based on the shared URL. To learn how to optimize for Facebook's Open Graph, visit their ['Sharing Best Practices' guide](https://developers.facebook.com/docs/opengraph/howtos/maximizing-distribution-media-content/).
@@ -76,9 +76,9 @@ To share content on Facebook, QuickShare links to the Facebook share endpoint, w
 
 Specifying this attribute will trigger an Ajax GET request to get the number of times the URL has been shared on Facebook (does not include likes/comments/etc). This approach uses a public Facebook API, but support might unexpectedly end. The `selector` value is the CSS selector of the HTML element who's text value to manipulate.
 
----
+
 ##Google Plus (sharing)
----
+
 `data-qs-service="google-plus-share"`
 
 To share content on Google Plus, QuickShare links to the Google Plus Share endpoint, which opens up a dialogue to share a link through the currently logged-in user's account. Google Plus will automatically fill out the snippet (thumbnail, etc) attached to the post based on the shared URL, using information gathered through its web crawler. To learn how to optimize for Google Plus's web crawler, visit their [snippet guide](https://developers.google.com/+/web/snippet/).
@@ -87,9 +87,9 @@ To share content on Google Plus, QuickShare links to the Google Plus Share endpo
 
 *no additional attributes*
 
----
+
 ##E-Mail
----
+
 `data-qs-service="mailto"`
 
 To share through e-mail, QuickShare currently relies on a native mail client to handle the sending of the email. Therefore the link will simply open up the default mail client installed on the client device, with a customizable set of fields already filled out. QuickShare uses the URI scheme `mailto`, which means the  tag will look like:
@@ -119,9 +119,9 @@ The email address of the account to which to send the email. To add multiple add
 
 `data-qs-send-to="one@example.com,two@example.com"`
 
----
+
 ##Reddit
----
+
 `data-qs-service="reddit"`
 
 Sharing on reddit will link to the submit portal for reddit, with the value of the `data-qs-url` attribute as the content link to be shared, and the value of the `data-qs-title` attribute as the title of the post.
@@ -134,9 +134,9 @@ Sharing on reddit will link to the submit portal for reddit, with the value of t
 
 Specifying this attribute will trigger an Ajax GET request to get the number of upvotes the URL received on reddit. The `selector` value is the CSS selector of the HTML element who's text value to manipulate.
 
----
+
 ##Hacker News
----
+
 `data-qs-service="hacker-news"`
 
 Sharing on Hacker News will link to the submit portal for Hacker News, with the value of the `data-qs-url` attribute as the content link to be shared, and the value of the `data-qs-title` attribute as the title of the post.
@@ -149,9 +149,8 @@ Sharing on Hacker News will link to the submit portal for Hacker News, with the 
 
 Specifying this attribute will trigger an Ajax GET request to get the number of points the URL received on Hacker News. The `selector` value is the CSS selector of the HTML element who's text value to manipulate.
 
----
+
 ##LinkedIn
----
 
 `data-qs-service="linkedin"`
 
@@ -171,9 +170,8 @@ The message body of the share dialog that will be published alongside the url.
 
 The source where the content was originated from.
 
----
+
 ##Pinterest
----
 
 `data-qs-service="pinterest"`
 
