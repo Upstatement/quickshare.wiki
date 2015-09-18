@@ -8,30 +8,30 @@ Any customization of the content that gets shared takes the form of data attribu
 
 #####URL
 
-* `data-qs-url="http://url"`
+`data-qs-url="http://url"`
 
 The url to share. The default is the value of `window.location.href`, the current window's URL, although it is highly recommended to override this value as it is better to have a descriptive, permanent URL used when sharing on social media.
 
 #####Title
 
-* `data-qs-title="title"`
+`data-qs-title="title"`
 
 The title of the content to share. This field is not always used by every service but it is recommended that it is defined. The default is `Sharing: `.
 
 #####Suffix
 
-* `data-qs-suffix="suffix"`
+`data-qs-suffix="suffix"`
 
 A string to append to the end of the URL. *Note*: that the URL will remove all trailing forward slashes from the URL before adding the suffix, and to add one to the beginning of the suffix if intended. If not specified, the URL will remain unchanged from the value of the `data-qs-url` attribute.
 
 ##### Target
 
-* `target="value"`
+`target="value"`
 
 This is a link tag attribute as [defined by W3C](http://www.w3schools.com/tags/att_a_target.asp) and tells the browser how the link should be opened (eg in a new window/tab). The possible relevant values for the attribute are:
 
-* `_blank` - open link in new window or tab
-* `_self` - open link in same window (default)
+`_blank` - open link in new window or tab
+`_self` - open link in same window (default)
 
 
 ##Twitter
@@ -45,19 +45,19 @@ To share content on Twitter, Twitter exposes an endpoint to compose a tweet usin
 
 ##### Tweet Body
 
-* `data-qs-tweet-body="message"`
+`data-qs-tweet-body="message"`
 
 The message you want to tweet. If not defined, it defaults to the value of the `data-qs-title` attribute. The shared URL will follow directly after the tweet.
 
 ##### Via Username
 
-* `data-qs-via-username="username"`
+`data-qs-via-username="username"`
 
 The Twitter username intended as the account who linked the content. Will append "via @*username*" to the end of the tweet. Twitter handles resolving the username after the user posts the tweet. This parameter is optional, default is for it not to be included in the message.
 
 ##### Count Selector
 
-* `data-qs-count-selector="selector"`
+`data-qs-count-selector="selector"`
 
 Specifying this attribute will trigger an Ajax GET request to get the number of times the URL has been tweeted. Note that this is a naive approach - support might end unexpectedly and it will only look for exactly the same URL (not different versions - `http://www.test.com`, `http://test.com`, and `http://www.test.com` are all different). The `selector` value is the CSS selector of the HTML element who's text value to manipulate.
 
@@ -72,7 +72,7 @@ To share content on Facebook, QuickShare links to the Facebook share endpoint, w
 
 ##### Count Selector
 
-* `data-qs-count-selector="selector"`
+`data-qs-count-selector="selector"`
 
 Specifying this attribute will trigger an Ajax GET request to get the number of times the URL has been shared on Facebook (does not include likes/comments/etc). This approach uses a public Facebook API, but support might unexpectedly end. The `selector` value is the CSS selector of the HTML element who's text value to manipulate.
 
@@ -101,19 +101,19 @@ To share through e-mail, QuickShare currently relies on a native mail client to 
 
 #####Mail Body
 
-* `data-qs-mail-body="message"`
+`data-qs-mail-body="message"`
 
 The body of the email. This defaults to the value of the `data-qs-title` attribute followed by a space, then the value of the `data-qs-url` attribute.
 
 #####Subject
 
-* `data-qs-subject="subject"`
+`data-qs-subject="subject"`
 
 The subject header of the email. This defaults to the value of the `data-qs-title` attribute.
 
 #####Send To
 
-* `data-qs-send-to="receiver@emailclient.com"`
+`data-qs-send-to="receiver@emailclient.com"`
 
 The email address of the account to which to send the email. To add multiple addresses, simply have each address comma separated, such as in the example below.
 
@@ -130,7 +130,7 @@ Sharing on reddit will link to the submit portal for reddit, with the value of t
 
 ##### Count Selector
 
-* `data-qs-count-selector="selector"`
+`data-qs-count-selector="selector"`
 
 Specifying this attribute will trigger an Ajax GET request to get the number of upvotes the URL received on reddit. The `selector` value is the CSS selector of the HTML element who's text value to manipulate.
 
@@ -145,7 +145,7 @@ Sharing on Hacker News will link to the submit portal for Hacker News, with the 
 
 ##### Count Selector
 
-* `data-qs-count-selector="selector"`
+`data-qs-count-selector="selector"`
 
 Specifying this attribute will trigger an Ajax GET request to get the number of points the URL received on Hacker News. The `selector` value is the CSS selector of the HTML element who's text value to manipulate.
 
@@ -160,13 +160,13 @@ To share content on LinkedIn, LinkedIn exposes an endpoint to compose a share di
 
 ##### Summary
 
-* `data-qs-summary="summary"`
+`data-qs-summary="summary"`
 
 The message body of the share dialog that will be published alongside the url.
 
 ##### Source
 
-* `data-qs-source="source"`
+`data-qs-source="source"`
 
 The source where the content was originated from.
 
@@ -181,12 +181,12 @@ To share content on Pinterest, Pinterest exposes an endpoint to compose a pin us
 
 ##### Image
 
-* `data-qs-image="http://my-link-to-an-image"`
+`data-qs-image="http://my-link-to-an-image"`
 
 The image that will appear on the pin.
 
 ##### Description
 
-* 'data-qs-description="description"`
+`data-qs-description="description"`
 
 A note or summary of the item being pinned.
