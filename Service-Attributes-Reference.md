@@ -1,7 +1,7 @@
-Any customisation of the content that gets shared takes the form of data attributes on the anchor tag. The values of the attributes do not have to be percent-escaped.
+Any customization of the content that gets shared takes the form of data attributes on the anchor tag. The values of the attributes do not have to be percent-escaped.
 
 ---
-###Common
+##Common
 ---
 
 *The following attributes are available for all social media*
@@ -34,12 +34,12 @@ This is a link tag attribute as [defined by W3C](http://www.w3schools.com/tags/a
 * `_self` - open link in same window (default)
 
 ---
-###Twitter
+##Twitter
 ---
 
 `data-qs-service="twitter"`
 
-To share content on Twitter, Twitter exposes an endpoint to compose a tweet using the user's current logged-in account, with a fully customisible message.
+To share content on Twitter, Twitter exposes an endpoint to compose a tweet using the user's current logged-in account, with a fully customizable message.
 
 ####Attributes
 
@@ -62,7 +62,7 @@ The Twitter username intended as the account who linked the content. Will append
 Specifying this attribute will trigger an Ajax GET request to get the number of times the URL has been tweeted. Note that this is a naive approach - support might end unexpectedly and it will only look for exactly the same URL (not different versions - `http://www.test.com`, `http://test.com`, and `http://www.test.com` are all different). The `selector` value is the CSS selector of the HTML element who's text value to manipulate.
 
 ---
-###Facebook (sharing)
+##Facebook (sharing)
 ---
 `data-qs-service="facebook-share"`
 
@@ -77,7 +77,7 @@ To share content on Facebook, QuickShare links to the Facebook share endpoint, w
 Specifying this attribute will trigger an Ajax GET request to get the number of times the URL has been shared on Facebook (does not include likes/comments/etc). This approach uses a public Facebook API, but support might unexpectedly end. The `selector` value is the CSS selector of the HTML element who's text value to manipulate.
 
 ---
-###Google Plus (sharing)
+##Google Plus (sharing)
 ---
 `data-qs-service="google-plus-share"`
 
@@ -88,11 +88,11 @@ To share content on Google Plus, QuickShare links to the Google Plus Share endpo
 *no additional attributes*
 
 ---
-###E-Mail
+##E-Mail
 ---
 `data-qs-service="mailto"`
 
-To share through e-mail, QuickShare currently relies on a native mail client to handle the sending of the email. Therefore the link will simply open up the default mail client installed on the client device, with a customisable set of fields already filled out. QuickShare uses the URI scheme `mailto`, which means the  tag will look like:
+To share through e-mail, QuickShare currently relies on a native mail client to handle the sending of the email. Therefore the link will simply open up the default mail client installed on the client device, with a customizable set of fields already filled out. QuickShare uses the URI scheme `mailto`, which means the  tag will look like:
 
 ```html
 <a href="mailto:receiver@gmail.com?body=message&subject=subject">
@@ -120,7 +120,7 @@ The email address of the account to which to send the email. To add multiple add
 `data-qs-send-to="one@example.com,two@example.com"`
 
 ---
-###Reddit
+##Reddit
 ---
 `data-qs-service="reddit"`
 
@@ -135,7 +135,7 @@ Sharing on reddit will link to the submit portal for reddit, with the value of t
 Specifying this attribute will trigger an Ajax GET request to get the number of upvotes the URL received on reddit. The `selector` value is the CSS selector of the HTML element who's text value to manipulate.
 
 ---
-###Hacker News
+##Hacker News
 ---
 `data-qs-service="hacker-news"`
 
@@ -150,12 +150,12 @@ Sharing on Hacker News will link to the submit portal for Hacker News, with the 
 Specifying this attribute will trigger an Ajax GET request to get the number of points the URL received on Hacker News. The `selector` value is the CSS selector of the HTML element who's text value to manipulate.
 
 ---
-###LinkedIn
+##LinkedIn
 ---
 
 `data-qs-service="linkedin"`
 
-To share content on LinkedIn, LinkedIn exposes an endpoint to compose a share dialog using the user's current logged-in account, with a fully customisible message. *LinkedIn uses the `title` attribute as the title of the message*.
+To share content on LinkedIn, LinkedIn exposes an endpoint to compose a share dialog using the user's current logged-in account, with a fully customizable message. *LinkedIn uses the `title` attribute as the title of the message*.
 
 ####Attributes
 
@@ -171,3 +171,24 @@ The message body of the share dialog that will be published alongside the url.
 
 The source where the content was originated from.
 
+---
+##Pinterest
+---
+
+`data-qs-service="pinterest"`
+
+To share content on Pinterest, Pinterest exposes an endpoint to compose a pin using the user's current logged-in account, with a fully customizable message.
+
+####Attributes
+
+##### Image
+
+* `data-qs-image="http://my-link-to-an-image"`
+
+The image that will appear on the pin.
+
+##### Description
+
+* 'data-qs-description="description"`
+
+A note or summary of the item being pinned.
