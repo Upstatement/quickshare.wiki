@@ -15,6 +15,8 @@ Currently, the services supported are:
 * Email (native client/mailto)
 * Hacker News
 * Reddit
+* Pinterest
+* LinkedIn
 
 **What customization options are available for the content I want to share on Twitter, Facebook, Google Plus etc?**
 
@@ -22,7 +24,7 @@ Great question! Check out our [Service Attributes Reference](https://github.com/
 
 **QuickShare is too big! Can you make it smaller?**
 
-Part of the way QuickShare was written was to accomodate different use cases. So if you want to 'trim the fat' and reduce it to the minimum you need (including what dependencies are required), check out the [Slimming Down](https://github.com/Upstatement/quickshare/wiki/Slimming-Down) guide.
+Part of the way QuickShare was written was to accommodate different use cases. So if you want to 'trim the fat' and reduce it to the minimum you need (including what dependencies are required), check out the [Slimming Down](https://github.com/Upstatement/quickshare/wiki/Slimming-Down) guide.
 
 **What testing have you done?**
 
@@ -32,4 +34,4 @@ The QuickShare repository comes with some existing test automation. This is main
 
 Check out our '[What needs to be done?](https://github.com/Upstatement/quickshare/wiki/What-needs-to-be-done%3F)' page. 
 
-tl;dr - More services! More customisation! More testing!
+tl;dr - More services! More customization! More testing!
