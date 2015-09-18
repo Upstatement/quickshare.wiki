@@ -4,9 +4,6 @@ So you want to help out? That's great! If you want some ideas for what to do, he
 
 On the to do list:
 
-* reddit
-* linkedin
-* pinterest
 * stumbleupon
 * digg
 
