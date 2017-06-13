@@ -31,6 +31,6 @@ The QuickShare repository comes with some existing test automation. This is main
 
 ### How can I contribute?
 
-Check out our [Contributing](https://github.com/Upstatement/quickshare/wiki/Contributing) page or the [Issues](https://github.com/Upstatement/quickshare/issues) tab in the GitHub repo. 
+Check out our [Contributing](https://github.com/Upstatement/quickshare/wiki/Contributing) page or the [Issues](https://github.com/Upstatement/quickshare/issues) tab in the repo. 
 
 tl;dr - More services! More customization! More testing!
